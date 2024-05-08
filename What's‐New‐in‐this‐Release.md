@@ -10,21 +10,6 @@ List of changes throughout all releases. <br>
 <sub>Starting with Most Recent [in Decending order]</sub>
 </h4>
 <ul>
-<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/27032">Fix printf et.al. expecting F-strings</a></li>
-<li>🧑‍💻 <a href="https://github.com/MarlinFirmware/Marlin/pull/27040">Improve make tests-all-local</a></li>
-<li>🎨 <a href="https://github.com/MarlinFirmware/Marlin/pull/26949">Clarify some string parameters</a></li>
-<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/26842">Assert TMC slave addresses, minor pins cleanup</a></li>
-<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27009">More suppressible warnings</a></li>
-<li>🩹 <a href="https://github.com/MarlinFirmware/Marlin/pull/26985">Free debug pins in HC32 HAL</a></li>
-<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/26988">Rework MKS Monster8 pins</a></li>
-<li>📝 <a href="https://github.com/MarlinFirmware/Marlin/pull/27016">Update comments to match board labeling</a></li>
-<li>🩹 IA-Creality minor cleanup</a></li>
-<li>🩹 Simple IA-Creality babystep patch</a></li>
-<li>🚸 <a href="https://github.com/MarlinFirmware/Marlin/pull/26952">Fix duplicate temperature report</a></li>
-<li>✏️ <a href="https://github.com/MarlinFirmware/Marlin/pull/27002">MPCTEMP_START => MPC_STARTED</a></li>
-<li>🔧 <a href="https://github.com/MarlinFirmware/Marlin/pull/27008">BIQU MicroProbe V2 pull-up warning</a></li>
-<li>🎨 <a href="https://github.com/MarlinFirmware/Marlin/pull/27007">Format pins which fail validation</a></li>
-<li>✅ <a href="https://github.com/MarlinFirmware/Marlin/pull/26996">CI - Validate Pins Formatting</a></li>
 <li>🎨 Clean up after recent PRs</a></li>
 <li>🐛 <a href="https://github.com/MarlinFirmware/Marlin/pull/26995">Fix Flags<N> data storage width</a></li>
 <li>✅ <a href="https://github.com/MarlinFirmware/Marlin/pull/26994">Add additional unit tests for types.h</a></li>
